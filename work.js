@@ -82,8 +82,8 @@
   const SOCIAL_SLIDES = SOCIAL_FILES.map((item, idx) => ({
     thumb: ik(item.path, item.root ? 'w-640,q-75' : 'w-480,q-75'),
     full: ik(item.path, 'w-1400,q-85'),
-    caption: `Social content for a SaaS brand — ${item.detail} (${idx + 1} of ${SOCIAL_FILES.length})`,
-    alt: `Launch posts, template drops and campaign creative for a SaaS brand (${idx + 1} of ${SOCIAL_FILES.length})`,
+    caption: `Social media graphics across different niches — ${item.detail} (${idx + 1} of ${SOCIAL_FILES.length})`,
+    alt: `Social media graphics and campaign creative across different niches (${idx + 1} of ${SOCIAL_FILES.length})`,
     tag: 'Client work',
     tall: false
   }));
@@ -196,8 +196,8 @@
       category: 'social',
       categoryLabel: 'Social · 26 items',
       tag: 'Client work',
-      caption: 'Social content for a SaaS brand',
-      alt: 'Launch posts, template drops and campaign creative for a SaaS brand',
+      caption: 'Social media graphics across different niches',
+      alt: 'Social media graphics, launch posts and campaign creative across different niches',
       thumb: ik('Social Media Content (2).webp', 'w-640,q-75'),
       full: ik('Social Media Content (2).webp', 'w-1400,q-85'),
       tall: false,
@@ -255,8 +255,8 @@
       category: 'websites',
       categoryLabel: 'Website',
       tag: 'Client work',
-      caption: 'forthewoo.co: listening site',
-      alt: 'Listening site for forthewoo.co',
+      caption: 'Mister Motivation: For The Woo music pre-release site',
+      alt: 'Music pre-release listening site for Mister Motivation (forthewoo.co)',
       thumb: ik('Website/screencapture-listen-forthewoo-co-2026-08-27-08_34_53.png', 'w-640,q-75'),
       full: ik('Website/screencapture-listen-forthewoo-co-2026-08-27-08_34_53.png', 'w-1400,q-80'),
       tall: true
@@ -266,8 +266,8 @@
       category: 'websites',
       categoryLabel: 'Website',
       tag: 'Concept',
-      caption: 'Sports club site: home page',
-      alt: 'Sports club website home page',
+      caption: 'Worcester Majors website: home page',
+      alt: 'Worcester Majors website home page',
       thumb: ik('Website/screencapture-preview-1780413127033487825-vibepreview-com-2026-08-27-08_38_58.png', 'w-640,q-75'),
       full: ik('Website/screencapture-preview-1780413127033487825-vibepreview-com-2026-08-27-08_38_58.png', 'w-1400,q-80'),
       tall: true
@@ -277,8 +277,8 @@
       category: 'websites',
       categoryLabel: 'Website',
       tag: 'Concept',
-      caption: 'Sports club site: team page',
-      alt: 'Sports club website team page',
+      caption: 'Worcester Majors website: team page',
+      alt: 'Worcester Majors website team page',
       thumb: ik('Website/screencapture-preview-1780413127033487825-vibepreview-com-team-2026-08-27-08_38_32.png', 'w-640,q-75'),
       full: ik('Website/screencapture-preview-1780413127033487825-vibepreview-com-team-2026-08-27-08_38_32.png', 'w-1400,q-80'),
       tall: true
@@ -288,8 +288,8 @@
       category: 'websites',
       categoryLabel: 'Website',
       tag: 'Concept',
-      caption: 'Sports club site: news page',
-      alt: 'Sports club website news page',
+      caption: 'Worcester Majors website: news page',
+      alt: 'Worcester Majors website news page',
       thumb: ik('Website/screencapture-preview-1780413127033487825-vibepreview-com-news-2026-08-27-08_41_18.png', 'w-640,q-75'),
       full: ik('Website/screencapture-preview-1780413127033487825-vibepreview-com-news-2026-08-27-08_41_18.png', 'w-1400,q-80'),
       tall: true

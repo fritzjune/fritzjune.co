@@ -65,7 +65,7 @@
       step: '03',
       title: "Now I work like it's mine.",
       body:
-        "For about four years I've supported founders, coaches and online business owners across marketing, operations and executive support. I treat the business like my own, which means I don't wait to be handed things.",
+        "For about four years I've supported solo founders, new startups, coaches and growing businesses across marketing, operations and executive support. Whether you're starting from scratch with no site and no systems, or already moving fast, I treat the business like my own and don't wait to be handed things.",
       pullQuoteAfter:
         'I think like a founder, work like a founder, and treat every business I support as if it were my own.',
       media: {
@@ -73,7 +73,7 @@
         src: `${IK_BASE}About%20Me%20Asset.png?updatedAt=1794396438652&tr=w-960,q-80`,
         poster: '',
         alt: "Portrait of Fritz June smiling in a teal blazer with 'a little about me' behind her",
-        caption: 'Four years supporting founders across marketing, operations and executive priorities.'
+        caption: 'Four years supporting solo founders and startups across marketing, operations and executive priorities.'
       },
       gallery: []
     },
